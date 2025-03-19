@@ -36,7 +36,7 @@ Imagine a **storybook 📖** where every part of the story is carefully labeled.
 ```xml
 <story>
   <title>The Magic of XML</title>
-  <author>Lucy Berry</author>
+  <author>Berry</author>
   <chapter>
     <name>Introduction</name>
     <content>Once upon a time, XML brought order to the chaos of data...</content>
@@ -69,7 +69,7 @@ XML follows a **hierarchical structure** — like a family tree 👨‍👩‍�
       <grade>A</grade>
     </student>
     <student>
-      <name>Cindy Melons</name>
+      <name>Melons</name>
       <grade>B+</grade>
     </student>
   </class>
@@ -106,8 +106,8 @@ XML has a few important rules to follow:
 
 ✅ **Rule 2:** XML tags are **case-sensitive**.  
 ```xml
-<Author>Lucy Berry</Author> ✅
-<author>Lucy Berry</author> ❌
+<Author>Berry</Author> ✅
+<author>Berry</author> ❌
 ```
 
 ✅ **Rule 3:** XML must have **one root element**.  
@@ -121,7 +121,7 @@ XML has a few important rules to follow:
 
 ✅ **Rule 4:** Attribute values must be **quoted**.  
 ```xml
-<book title="XML Basics" author="Lucy Berry" />
+<book title="XML Basics" author="Berry" />
 ```
 
 ---
